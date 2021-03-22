@@ -1,15 +1,15 @@
 There is a set of methods in pyBumpHunter which only purpose is to display the results of the last scan method called.  
 Those methods use the parameters and results stored in the inner variables of the BumpHunter class.  
-[More about BumpHunter inner variables]().
+[More about BumpHunter inner variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Inner-variables).
 
 The results can be displayed either in text format (`stdout`) or as plots.
 
-**Note:** Some of these functions use the same `is_hist` used by the scan methods ([see section](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-Methods)).
+**Note:** Some of these functions use the same `is_hist` used by the scan methods ([see section](https://github.com/scikit-hep/pyBumpHunter/wiki/Scan-Methods)).
 
 
 ## Text format display methods
 
-There are 2 methods in the BmpHunter class that display results this way.
+There are 2 methods in the pyBumpHunter classes that display results this way.
 
 ### `PlotBumpInfo`
 
@@ -17,7 +17,7 @@ Method that print the local information about the most significant bump in data.
 The position and width of the bump is given in number of bins.  
 The displayed p-value and test statistic (t) correspond to the most interesting local values found during the scan.
 
-This method doesn't take any argument, it only uses BumpHunter inner variables in order to retrieve the results and parameters of the last scan performed.
+This method doesn't take any argument, it only uses inner variables in order to retrieve the results and parameters of the last scan performed.
 
 ### `PlotBumpTrue`
 
@@ -31,7 +31,7 @@ The displayed p-value and significance correspond to the global values calculate
     The data distribution.  
     It must be the same that the one used when calling the last scan function.
 
-This method also uses the `is_hist` argument mentioned previously as well as the BumpHunter inner variables in order to retrieve the results and parameters of the last scan performed.
+This method also uses the `is_hist` argument mentioned previously as well as the inner variables in order to retrieve the results and parameters of the last scan performed.
 
 
 ## Plot display functions
@@ -70,7 +70,7 @@ In addition of the `filename` argument, the `PlotBump` function takes the follow
     The background distribution.  
     It must be the same that the one used when calling the last scan function.
 
-This function also uses the `is_hist` argument mentioned previously as well as the BumpHunter inner variables in order to retrieve the results and parameters of the last scan performed.
+This function also uses the `is_hist` argument mentioned previously as well as the inner variables in order to retrieve the results and parameters of the last scan performed.
 
 
 ### `GetTomography`
@@ -78,13 +78,15 @@ This function also uses the `is_hist` argument mentioned previously as well as t
 Method that does a tomography plot showing the local p-value for every positions and widths of the scan window.  
 Each tested window is shown as an horizontal lines which position and width match the ones of the corresponding windows.  
 
+**NOTE :** This method only exists in 1D.
+
 #### Arguments
 In addition of the `filename` argument, the `GetTomography` method takes the following:
 * `data`
     The data distribution.  
     It must be the same that the one used when calling the last scan function.
 
-This method also uses the `is_hist` argument mentioned previously as well as the BumpHunter inner variables in order to retrieve the results and parameters of the last scan performed.
+This method also uses the `is_hist` argument mentioned previously as well as the inner variables in order to retrieve the results and parameters of the last scan performed.
 
 ### `PlotBHstat`
 
@@ -103,6 +105,8 @@ This method also uses the BumpHunter inner variables in order to retrieve the re
 
 Method that plots the evolution of the reached significance during the last signal injection performed.  
 This plot shows the significance on the y-axis and the signal strength on the x-axis.
+
+**NOTE :** Since signal injection is not yet implemented in `BumpHunter2D` class, this method only work in 1D.
 
 #### Arguments
 The `PlotInject` method takes only the `filename` argument.
