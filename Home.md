@@ -1,6 +1,14 @@
 # Welcome to the pyBumpHunter wiki!
 
-pyBumpHunter provide a unique BumpHunter class that contains all the required methods to "bump hunt" with ease.
+pyBumpHunter provide two unique classes that contains all the required methods to "bump hunt" with ease in both 1 and 2 dimensions.
+
+The `BumpHunter` class allows to use the BumpHunter algorithm on 1D distributions.  
+It has been tested against the c++ internal version developed by the [ATLAS collaboration](https://atlas.cern/).
+
+The `BumpHunter2D` class is a extension of the BumpHunter algorithm to 2D distributions.  
+This is a new way of "bump hunting".  
+**NOTE :**  
+Since it is (apparently) the first application of the BumpHunter algorithm in 2D, the `BumpHunter2D` class is still under testing.
 
 ### Table of contents
 * [Methods](https://github.com/lovaslin/pyBumpHunter/wiki/Methods)
