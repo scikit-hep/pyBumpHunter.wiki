@@ -3,15 +3,17 @@ Here is the list of all the inner parameter variables available in the BumpHunte
 ## Histogram parameters
 
 ### `rang`  
-Array-like of two floats specifying the x-axis range of the distribution to be considered in the histograms.
+Array-like of two floats specifying the x-axis range of the distribution to be considered in the histograms.  
+In 2D, you must specify both x-axis and y-axis ranges.  
 If `None`, the range is determined automatically when calling a scan function.  
 Default to `None`.
 
 ### `bins`  
 Specify the binning of the histograms. It can be either a positive integer or a array-like of floats.  
 If integer (N), histograms are made with N even bins.  
-If array-like (a), histograms are made with `len(a)-1` bins which edges correspond to the values of a.  
-Default to `60`.
+If array-like (a), histograms are made with `len(a)-1` bins which edges correspond to the values of a. 
+In 2D you must specify either 2 integers (N,N) or a 2D array-like [ax,ay] in order to set both x-axis and y-axis binning.  
+Default to `60` in 1D and `[20,20]` in 2D.
 
 ### `weights`  
 Specify the normalization weights associated to the background events. It must be a array-like of float of the same dimension than the background distribution array.
@@ -19,7 +21,7 @@ If `None`, no normalization weight will be considered (same as an array of `1.0`
 Default to `None`.
 
 **Note:**
-See the note in the [scan functions section](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-functions) about special use of the `weights` global variable.
+See the note in the [scan functions section](https://github.com/scikit-hep/pyBumpHunter/wiki/Scan-functions) about special use of the `weights` global variable.
 
 
 ## Scan parameters
@@ -31,7 +33,7 @@ Default to `'excess'`.
 
 ### `width_min`  
 Specify the minimum allowed width of the scan window in number of bins.  
-Default to `1`.
+Default to `1` in 1D and `[1,1]` in 2D.
 
 ### `width_max`  
 Specify the minimum allowed width of the scan window in number of bins.  
@@ -40,17 +42,22 @@ Default to `None`.
 
 ### `width_step`  
 Number of bins by which the scan window width is increased at each step (in number of bins).  
-Default to `1`.
+Default to [`1`] in 1D and `[1,1]` in 2D.
 
 ### `scan_step`  
 Number of bins by which the scan window position is shifted at each step (in number of bins).  
 Can be either `'half'`, `'full'` or a positive integer.  
 If, `'full'`, the scan step is equal to the current scan window width.  
 If, `'half'`, the scan step is equal to the current scan window width divided by 2.  
-Default to `1`.
+Default to [`1`] in 1D and `[1,1]` in 2D.
+
+### `useSideBand`  
+Boolean specifying if side-band normalization should be used when computing local p-values.  
+Using side-band normalization will enhance the bump significance when the reference background fits well the data outside of the bump window.  
+Default to 'False'.
 
 ### `Npe`  
- Number of pseudo-experiments to be sampled from the reference background distribution and scanned.  
+Number of pseudo-experiments to be sampled from the reference background distribution and scanned.  
 Default to `100`.
 
 ### `Nworker`  
@@ -59,7 +66,7 @@ If less or equal to `1`, parallelism is disabled (only one thread).
 Default to `4` (because most machines nowadays have at least a 4 core CPU).
 
 
-## Signal injection parameters
+## Signal injection parameters (*Note used in `BumpHunter2D` class yet*)
 
 ### `str_min`  
 Minimal signal strength to be injection in the background during signal injection (first iteration).  
