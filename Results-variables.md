@@ -1,5 +1,5 @@
 Here is a list of all the inner results variables available in the BumpHunter class.  
-In order to fully understand how they work, please refer to the [Inner parameter variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Parameter-variables).
+In order to fully understand how they work, please refer to the [Inner parameter variables section](https://github.com/lovaslin/scikit-hep/wiki/Parameter-variables).
 
 ## Scan results
 
@@ -8,7 +8,7 @@ For the signal injection, the stored results correspond to the last injection, w
 
 **Note:**  
 Depending on the scan method you use, the inner result variables might be defined differently.
-[More about scan methods](https://github.com/lovaslin/pyBumpHunter/wiki/Scan-methods).
+[More about scan methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Scan-methods).
 
 ### `global_Pval`  
 The global p-value calculated from the BumpHunter test statistic distribution.
@@ -55,7 +55,7 @@ This complicated variable can be used for example to make a tomography plot.
 **Note:**  
 Currently, the `res_ar` variable is only relevant when calling the `BumpScan` method.
 
-## Injection results
+## Injection results (*Note used in `BumpHunter2D` class yet*)
 
 These variables store the results specific to the signal injection performed by the method `SignalInject`.
 
