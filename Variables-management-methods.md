@@ -1,7 +1,7 @@
-In order to manage the numerous inner variables of the BumpHunter class, a few methods are proposed.  
+In order to manage the numerous inner variables of the pyBumpHunter classes, a few methods are proposed.  
 These methods allow for example to export/import the parameters and results of the last scan method using a python dict format.
 
-[More about BumpHunter inner variables](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables)
+[More about BumpHunter inner variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Inner-variables)
 
 ## `SaveState`
 
