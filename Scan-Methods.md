@@ -1,6 +1,6 @@
 Currently, there are two scan methods available:
-* One to perform a simple 1D bump hunt (either excess and deficit)
-* One to perform a signal injection test
+* One to perform a simple bump hunt (either excess and deficit)
+* One to perform a signal injection test (*only in 1D for now*)
 
 ## Common features
 
@@ -19,7 +19,7 @@ If the `is_hist` argument is not specified, all scan methods will by default ass
 
 ## `BumpScan`
 
-Method that perform a bump hunt on a 1D data distribution and compare it to a "expected" background distribution.
+Method that perform a bump hunt on a 1D or 2D data distribution and compare it to a "expected" background distribution.
 
 The `BumpScan` method will generate many pseudo-experiment by sampling from the background and produce a local p-value distribution from which is built the BumpHunter statistics distribution.
 
@@ -51,7 +51,7 @@ The results produced by the `BumpScan` method are stored in the following inner 
 
 * `BumpHunter.signal_eval`
 
-See the [Inner result variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables) for a detailed description.
+See the [Inner result variables section](https://github.com/scikit-hep/pyBumpHunter/wiki/Inner-variables) for a detailed description.
 
 
 ## `SignalInject`
@@ -64,6 +64,8 @@ Then, the function generate pseudo-experiment using both background and signal i
 These distributions are scanned in order to produce a BumpHunter statistics distributions which is compared to the background only distribution to compute a global p-value and significance.
 
 The process is repeated with a growing signal strength until the required number of sigmas is reached.
+
+**NOTE :** This method is not implemented in BumpHunter2D class yet.
 
 ### Arguments
 
@@ -84,7 +86,7 @@ In addition of the inner result variables used by the `BumpScan` method, the `Si
 
 * `BumpHunter.sigma_ar`
 
-See the [inner result variables section](https://github.com/lovaslin/pyBumpHunter/wiki/Inner-variables) for a detailed description.
+See the [inner result variables section](https://github.com/scikit-hep/pyBumpHunter/wiki/Inner-variables) for a detailed description.
 
 The inner result variables `SignalInject` share with the `BumpScan` method are filled with the results obtained during the last injection iteration (when the required sigma limit is reached).
 
