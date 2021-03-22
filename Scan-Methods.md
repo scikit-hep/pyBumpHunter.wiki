@@ -34,6 +34,13 @@ The `BumpScan` method takes two distributions as input:
 * `bkg`  
     The "expected" background used as a reference to be compared with data.
 
+* `do_pseudo`  
+    Boolean specifying if pseudo-data should be generated.  
+    If False, then the BumpHunter statistics distribution kept in memmory is used to compute the global p-value and significance.  
+    If there is nothing in memmory, the global p-value and significance will not be computed.  
+    This can be used to save time when doing several scans with the same reference background.  
+    Defaut to 'True'.
+
 ### Results
 
 The results produced by the `BumpScan` method are stored in the following inner result variables:
