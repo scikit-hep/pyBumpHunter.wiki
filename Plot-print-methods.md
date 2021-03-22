@@ -70,6 +70,11 @@ In addition of the `filename` argument, the `PlotBump` function takes the follow
     The background distribution.  
     It must be the same that the one used when calling the last scan function.
 
+* `useSideBand`  
+    Boolean specifying if the reference background should be corrected with side-band normalization.  
+    If None, the value of `self.useSideBand` is used instead.  
+    Default to `None`.
+
 This function also uses the `is_hist` argument mentioned previously as well as the inner variables in order to retrieve the results and parameters of the last scan performed.
 
 
