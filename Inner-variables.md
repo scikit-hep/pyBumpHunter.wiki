@@ -9,15 +9,15 @@ You can simply access it as follow:
 ```
 import pyBumpHunter
 
-BH = pyBumpHunter.BumpHunter()
+BH = pyBumpHunter.BumpHunter1D()
 print(BH.variable_name)
 ```
 
-Thus, most of the parameters that can be passed as argument of the init method of the 'BumpHunter' and `BumpHunter2D` classes can be set by accessing it after declaring a new instance.  
+Thus, most of the parameters that can be passed as argument of the init method of the 'BumpHunter1D' and `BumpHunter2D` classes can be set by accessing it after declaring a new instance.  
 
-It is also possible to access the results of the last scan function by accessing the result inner variables, so you don't have to depend only on the builtin display metohds of the `BumpHunter` and `BumpHunter2D` classes.
+It is also possible to access the results of the last scan function by accessing the result inner variables, so you don't have to depend only on the builtin display metohds of the `BumpHunter1D` and `BumpHunter2D` classes.
 
-Note that the result inner variables of the BumpHunter class can't be defined with the init method.
+Note that the result inner variables of the `BumpHunter1D` and `BmpHunter2D` class can't be defined with the init method.
 
 [See the full list of inner parameter variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Parameter-variables).  
 [See the full list of inner result variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Results-variables).
