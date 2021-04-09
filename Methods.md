@@ -1,14 +1,14 @@
 There are three kind of methods in pyBumpHunter:
-* [Scan methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Scan-functions)  
+* [Scan methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Scan-methods)  
     Apply the BumpHunter algorithm to data according to a specific set of parameters.
 
-* [Plot/print methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Plot-print-functions)  
+* [Plot/print methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Plot-print-methods)  
     Use the results of the scan methods to produce pretty plots and print results in a clear and concise way.
 
 * [Variables management methods](https://github.com/scikit-hep/pyBumpHunter/wiki/Variables-management-methods)  
     Help to manage all the parameter and result inner variables of the BumpHunter class.
 
-All these functions use the inner variables of the 'BumpHunter' and 'BumpHunter2D' classes to store the parameters and store/access results.  
+All these functions use the inner variables of the 'BumpHunter1D' and 'BumpHunter2D' classes to store the parameters and store/access results.  
 [More about inner variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Global-variables).
 
 **NOTE :** The `BUmpHunter2D` class is still under development/testing. All the scan and plot/print methods are not available yet.
