@@ -3,29 +3,29 @@ These methods allow for example to export/import the parameters and results of t
 
 [More about BumpHunter inner variables](https://github.com/scikit-hep/pyBumpHunter/wiki/Inner-variables)
 
-## `SaveState`
+## `save_state`
 
-This method save all the parameters and results currently stored in a BumpHunter instance into a python dict.  
+This method save all the parameters and results currently stored in a BumpHunter1D or BumpHunter2D instance into a python dict.  
 Each inner variable has a dedicated key entry in this python dict.
 
 Returns: 
 * `state` :  
-    The python dict containing all the parameter and results stored in a BumpHunter instance.  
+    The python dict containing all the parameter and results stored in a BumpHunter1D or BumpHunter2D instance.  
     The keys are identical to their corresponding inner variable names.
 
-## `ImportState`
+## `import_state`
 
-Method that import all the parameters and results of a previous BumpHunter instance in a new one.  
-This method can use the `state` dict returned by the `SaveState` method to perform this operation.
+Method that import all the parameters and results of a previous BumpHunter1D or BumpHunter2D instance in a new one.  
+This method can use the `state` dict returned by the `save_state` method to perform this operation.
 
 Arguments:
 * `state` :  
-    Python dict that follow the same specification than the one returned by the SaveState` method.
-    All the inner variables of this BumpHunter instance are overwritten by their corresponding dict entries.
+    Python dict that follow the same specification than the one returned by the save_state` method.
+    All the inner variables of this BumpHunter1D or BumpHunter2D instance are overwritten by their corresponding dict entries.
     **Note:** If a entry is missing, its corresponding inner variable will be set to its default value.
 
-## `Reset`
+## `reset`
 
-Method used to reset all the results stored in a BUmpHunter instance.  
+Method used to reset all the results stored in a BumpHunter1D or BUmpHunter2D instance.  
 **Use with caution !**  
-It is advised to save the results with the `SaveState` method before you erase them (unless you don't mind loosing them).
+It is advised to save the results with the `save_state` method before you erase them (unless you don't mind loosing them).
