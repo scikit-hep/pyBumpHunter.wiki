@@ -19,7 +19,7 @@ Nowadays, most machines (laptops, servers, ...) have multi-core CPUs, allowing u
 
 Because it would be a waste not to profit of such feature, pyBumpHunter gives a option to use multithreading in order to speed-up the scan functions.
 
-This feature can be enabled using the "Nworker" parameter.
+This feature can be enabled using the "nworker" parameter.
 
 This is a transparent features that doesn't require any fancy third party tools/library.
 
