@@ -51,22 +51,22 @@ If, `'full'`, the scan step is equal to the current scan window width.
 If, `'half'`, the scan step is equal to the current scan window width divided by 2.  
 Default to [`1`] in 1D and `[1,1]` in 2D.
 
-### `useSideBand`  
+### `use_sideband`  
 Boolean specifying if side-band normalization should be used when computing local p-values.  
 Using side-band normalization will enhance the bump significance when the reference background fits well the data outside of the bump window.  
 Default to 'False'.
 
-### `Npe`  
+### `npe`  
 Number of pseudo-experiments to be sampled from the reference background distribution and scanned.  
 Default to `100`.
 
-### `Nworker`  
+### `nworker`  
 Number of thread to be run in parallel when scanning all the histograms (data and pseudo-data).
 If less or equal to `1`, parallelism is disabled (only one thread).
 Default to `4` (because most machines nowadays have at least a 4 core CPU).
 
 
-## Signal injection parameters (*Note used in `BumpHunter2D` class yet*)
+## Signal injection parameters (*Not used in `BumpHunter2D` class yet*)
 
 ### `str_min`  
 Minimal signal strength to be injection in the background during signal injection (first iteration).  
