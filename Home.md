@@ -2,7 +2,7 @@
 
 pyBumpHunter provide two unique classes that contains all the required methods to "bump hunt" with ease in both 1 and 2 dimensions.
 
-The `BumpHunter` class allows to use the BumpHunter algorithm on 1D distributions.  
+The `BumpHunter1D` class allows to use the BumpHunter algorithm on 1D distributions.  
 It has been tested against the c++ internal version developed by the [ATLAS collaboration](https://atlas.cern/).
 
 The `BumpHunter2D` class is a extension of the BumpHunter algorithm to 2D distributions.  
